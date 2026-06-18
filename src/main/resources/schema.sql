@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS Links
+(
+id SERIAL PRIMARY KEY,
+originalLink TEXT NOT NULL,
+shortLink TEXT NOT NULL,
+counter INTEGER NOT NULL
+);
